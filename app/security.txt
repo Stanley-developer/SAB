@@ -1,0 +1,619 @@
+Website Vulnerabilities — Batch 1 (1–200)
+Injection Vulnerabilities (1–50)
+SQL Injection (SQLi)
+Blind SQL Injection
+Time-Based SQL Injection
+Error-Based SQL Injection
+Union-Based SQL Injection
+Stacked SQL Injection
+Second-Order SQL Injection
+NoSQL Injection
+MongoDB Injection
+Command Injection
+OS Command Injection
+Shell Injection
+PHP Code Injection
+Remote Code Execution (RCE)
+Server-Side Template Injection (SSTI)
+XML Injection
+XPath Injection
+LDAP Injection
+CRLF Injection
+SMTP Injection
+Email Header Injection
+HTTP Header Injection
+SSI Injection
+HTML Injection
+JavaScript Injection
+CSS Injection
+JSON Injection
+YAML Injection
+SOAP Injection
+REST API Injection
+GraphQL Injection
+CSV Injection
+Formula Injection
+Host Header Injection
+Parameter Pollution
+Prototype Pollution
+PHP Object Injection
+Unsafe Deserialization
+Java Deserialization
+Pickle Deserialization
+XML External Entity (XXE)
+Local File Inclusion (LFI)
+Remote File Inclusion (RFI)
+Path Traversal
+Directory Traversal
+Null Byte Injection
+File Upload Injection
+Polyglot File Upload
+MIME Type Bypass
+Archive Extraction Injection
+Cross-Site Vulnerabilities (51–100)
+Cross-Site Scripting (XSS)
+Stored XSS
+Reflected XSS
+DOM-Based XSS
+Blind XSS
+Self XSS
+Mutation XSS
+Universal XSS
+Cross-Site Request Forgery (CSRF)
+Login CSRF
+Clickjacking
+UI Redressing
+Tabnabbing
+Open Redirect
+DOM Clobbering
+Cross-Origin Resource Sharing (CORS) Misconfiguration
+Same-Origin Policy Bypass
+Cross-Origin Data Leakage
+Browser Cache Poisoning
+Web Cache Poisoning
+Web Cache Deception
+Cookie Injection
+Cookie Tossing
+Cookie Fixation
+Session Riding
+CSP Bypass
+MIME Sniffing
+Cross-Origin Timing Attack
+postMessage Abuse
+Browser Extension Abuse
+Autofill Exploitation
+Clipboard Hijacking
+Drag-and-Drop Attack
+Link Manipulation
+HTML5 WebSocket Abuse
+Service Worker Abuse
+Local Storage Exposure
+Session Storage Exposure
+Browser History Leakage
+Referrer Leakage
+Mixed Content Vulnerability
+Third-Party Script Injection
+JSONP Abuse
+AngularJS Sandbox Escape
+React XSS Misuse
+Vue Template Injection
+DOM Prototype Manipulation
+Browser Fingerprinting Abuse
+Hidden Field Manipulation
+Client-Side Validation Bypass
+Authentication & Access Control Vulnerabilities (101–150)
+Broken Authentication
+Weak Password Policy
+Predictable Password Reset Tokens
+Password Reset Poisoning
+Session Hijacking
+Session Fixation
+Session Replay
+Weak Session IDs
+Missing Session Expiration
+Insecure Logout
+Account Enumeration
+Username Enumeration
+Email Enumeration
+Credential Stuffing
+Password Spraying
+Brute Force Login
+Missing Rate Limiting
+CAPTCHA Bypass
+Weak Multi-Factor Authentication
+MFA Bypass
+OTP Replay Attack
+OTP Brute Force
+OAuth Misconfiguration
+JWT None Algorithm Abuse
+JWT Signature Bypass
+SAML Misconfiguration
+Broken Access Control
+Missing Authorization Checks
+Insecure Direct Object Reference (IDOR)
+Forced Browsing
+Privilege Escalation
+Vertical Privilege Escalation
+Horizontal Privilege Escalation
+Role Manipulation
+Parameter Tampering
+Mass Assignment
+API Key Exposure
+Authentication Race Condition
+Shared Session Abuse
+Insecure Remember-Me Functionality
+Token Leakage
+Token Replay
+Predictable API Tokens
+API Authentication Weakness
+Missing Access Control on API
+Weak Admin Authentication
+Hardcoded Admin Credentials
+Exposed Debug Login
+Hidden Admin Panel Exposure
+Guest-to-Admin Escalation
+File & Upload Vulnerabilities (151–175)
+Unrestricted File Upload
+Double Extension Upload
+Executable File Upload
+Arbitrary File Upload
+Arbitrary File Read
+Arbitrary File Write
+Backup File Disclosure
+Source Code Disclosure
+Exposed .git Directory
+Exposed .svn Directory
+Exposed .env File
+Temporary File Exposure
+Log File Disclosure
+Configuration File Exposure
+Symlink Abuse
+File Type Confusion
+EXIF Metadata Leakage
+Image Parsing Exploits
+PDF Upload Exploits
+SVG XSS Upload
+Zip Slip
+File Overwrite Vulnerability
+Filename Injection
+Unsafe Download Functionality
+Hidden Upload Directory Exposure
+Server, API & Infrastructure Vulnerabilities (176–200)
+Server-Side Request Forgery (SSRF)
+Blind SSRF
+DNS SSRF
+Metadata Service Abuse
+Open Port Exposure
+Default Credentials
+Weak SSH Configuration
+Exposed Database Services
+Redis Misconfiguration
+Elasticsearch Exposure
+Docker Misconfiguration
+Kubernetes Misconfiguration
+Public Cloud Storage Exposure
+Insecure API Endpoints
+Excessive Data Exposure
+Broken Object Level Authorization (BOLA)
+API Rate Limit Bypass
+Insecure API Serialization
+API Mass Assignment
+API Function Level Authorization Bypass
+Verbose Error Messages
+Debug Mode Enabled
+Sensitive Data Exposure
+Hardcoded Secrets
+Insecure Logging
+Website Vulnerabilities — Batch 2 (201–400)
+Business Logic Vulnerabilities (201–240)
+Business Logic Bypass
+Coupon Reuse Vulnerability
+Negative Price Manipulation
+Quantity Manipulation
+Payment Bypass
+Double Spending
+Race Condition Purchase Abuse
+Inventory Manipulation
+Cart Manipulation
+Checkout Flow Bypass
+Discount Stacking Abuse
+Referral Reward Abuse
+Loyalty Point Manipulation
+Currency Conversion Abuse
+Tax Calculation Bypass
+Shipping Fee Bypass
+Subscription Bypass
+Trial Reset Abuse
+Free Account Upgrade
+Hidden Parameter Abuse
+Workflow Bypass
+Forced State Manipulation
+Duplicate Transaction Submission
+Refund Abuse
+Gift Card Abuse
+Booking Slot Abuse
+Appointment Collision Exploit
+Voting System Abuse
+Poll Manipulation
+Auction Bid Manipulation
+OTP Reuse Logic Flaw
+Invitation System Abuse
+Password Reset Workflow Abuse
+Multi-Step Validation Bypass
+User Impersonation Logic Flaw
+Trusting Client-Side Values
+Reward Farming Vulnerability
+Fake Verification Abuse
+Promo Code Prediction
+Business Rule Race Conditions
+Session & Cookie Vulnerabilities (241–280)
+Missing HttpOnly Cookie Flag
+Missing Secure Cookie Flag
+Missing SameSite Cookie Flag
+Weak Cookie Encryption
+Predictable Cookies
+Long-Lived Session Tokens
+Session Token in URL
+Session Leakage via Referrer
+Shared Session IDs
+Session Fixation Through URL
+Session Token Exposure in Logs
+Cross-Subdomain Cookie Abuse
+Cookie Path Confusion
+Session Persistence After Logout
+Session Confusion Attack
+Parallel Session Abuse
+Cookie Replay Attack
+Weak Remember-Me Cookies
+JWT Token Leakage
+JWT Expiration Bypass
+JWT Key Confusion
+JWT Algorithm Downgrade
+Unsigned JWT Acceptance
+OAuth Token Leakage
+Access Token Reuse
+Refresh Token Abuse
+Session Prediction
+Browser Session Storage Leakage
+Local Storage Token Theft
+Session Poisoning
+Session Cloning
+Session Sidejacking
+Insecure Token Rotation
+Session Swapping
+Session Injection
+Session Desynchronization
+Cross-Device Session Abuse
+Idle Session Abuse
+Concurrent Session Abuse
+Authentication Cookie Exposure
+API Vulnerabilities (281–320)
+Broken Object Level Authorization (BOLA)
+Broken Function Level Authorization
+Excessive Data Exposure
+Mass Assignment in APIs
+API Rate Limit Bypass
+API Enumeration
+API Endpoint Discovery
+Missing API Authentication
+Weak API Authentication
+Hardcoded API Keys
+Exposed API Documentation
+GraphQL Introspection Abuse
+GraphQL Query Depth Abuse
+REST Parameter Tampering
+API Versioning Weakness
+API Token Leakage
+Webhook Forgery
+Webhook Replay Attack
+Webhook Signature Bypass
+SOAP Action Spoofing
+JSON Web Token Abuse
+Insecure API Serialization
+API Injection Flaw
+API Business Logic Abuse
+API Pagination Abuse
+API Response Manipulation
+API Caching Weakness
+Missing API Encryption
+API Error Information Disclosure
+Cross-Tenant API Access
+API Privilege Escalation
+API Object Injection
+Insecure API File Upload
+GraphQL Injection
+REST Deserialization Attack
+API SSRF
+API Request Smuggling
+API Gateway Misconfiguration
+API Shadow Endpoints
+API Fuzzing Exposure
+Database Vulnerabilities (321–350)
+Exposed Database Port
+Weak Database Passwords
+Default Database Credentials
+SQL Debug Information Exposure
+Database Backup Exposure
+Public Database Access
+Insecure Database Permissions
+Overprivileged Database Users
+Database Enumeration
+Database Fingerprinting
+Database Error Leakage
+NoSQL Authentication Bypass
+MongoDB Public Exposure
+Redis Public Exposure
+Elasticsearch Public Exposure
+Cassandra Exposure
+Firebase Misconfiguration
+SQL Truncation Attack
+Blind Database Enumeration
+Insecure Stored Procedures
+Database Trigger Abuse
+Dynamic Query Injection
+Unsafe ORM Usage
+Query Timeout Abuse
+Database Resource Exhaustion
+Weak Database Encryption
+Hardcoded DB Credentials
+Database Replication Exposure
+Database Dump Leakage
+SQL Wildcard Injection
+Frontend & JavaScript Vulnerabilities (351–380)
+Client-Side Authorization Bypass
+Hidden Admin Controls in JavaScript
+Exposed API Keys in Frontend
+Source Map Exposure
+JavaScript Debug Information Leakage
+Client-Side Template Injection
+DOM XSS via innerHTML
+DOM XSS via document.write
+DOM XSS via eval()
+Unsafe JavaScript Execution
+Dynamic Script Injection
+Insecure CDN Usage
+Dependency Hijacking
+Malicious Third-Party Scripts
+Outdated JavaScript Libraries
+Prototype Pollution via Frontend
+AngularJS Expression Injection
+React dangerouslySetInnerHTML Misuse
+Vue XSS Misconfiguration
+Client-Side Redirect Abuse
+Browser Memory Leakage
+Client-Side Data Exposure
+JavaScript Object Pollution
+Service Worker Cache Poisoning
+IndexedDB Exposure
+Browser Autofill Leakage
+Clipboard API Abuse
+WebRTC IP Leakage
+Timing-Based JavaScript Attacks
+Client-Side CSRF
+Infrastructure & Deployment Vulnerabilities (381–400)
+Misconfigured Reverse Proxy
+CDN Misconfiguration
+Missing HTTPS Enforcement
+Weak TLS Configuration
+Expired SSL Certificates
+Self-Signed Certificate Abuse
+HTTP Downgrade Attack
+Weak Cipher Suites
+HSTS Misconfiguration
+Open Directory Listing
+Default Server Pages Enabled
+Server Banner Disclosure
+Exposed Development Environment
+Public Staging Server Exposure
+CI/CD Pipeline Exposure
+Exposed Jenkins Dashboard
+GitHub Secret Leakage
+Public Environment Variables
+Backup Server Exposure
+Test Endpoint Exposure
+Website Vulnerabilities — Batch 3 (401–600)
+Advanced Access Control Vulnerabilities (401–440)
+Broken Role Segregation
+Admin Panel Force Browsing
+Privilege Inheritance Flaw
+Unauthorized Resource Access
+Cross-Account Data Access
+Tenant Isolation Failure
+Object Reference Manipulation
+ACL Misconfiguration
+Group Permission Escalation
+Permission Caching Flaw
+Hidden Endpoint Exposure
+Temporary Permission Persistence
+Privilege Confusion
+API Scope Misconfiguration
+Access Token Scope Abuse
+Forgotten Authorization Checks
+Forced Password Change Bypass
+Admin-to-User Pivot Abuse
+Insecure Feature Flag Exposure
+Unrestricted Admin Actions
+Shared Resource Authorization Flaw
+Backup Account Abuse
+Legacy Endpoint Authorization Bypass
+Authorization Through Obscurity
+User Role Injection
+Multi-Tenant Access Bypass
+Group Membership Manipulation
+Disabled User Access Persistence
+Cross-Environment Authorization Flaw
+Role Cache Poisoning
+Admin Impersonation Abuse
+Session-to-Privilege Desync
+User ID Swapping
+Profile Ownership Bypass
+Cross-Organization Access
+Guest Access Escalation
+Unprotected Internal APIs
+Security Question Bypass
+Delegated Access Abuse
+Weak Access Revocation
+Advanced File & Storage Vulnerabilities (441–480)
+Arbitrary File Deletion
+Arbitrary Directory Creation
+Symbolic Link Traversal
+Temporary File Race Condition
+Shared Upload Namespace Collision
+Insecure File Rename Functionality
+File Metadata Injection
+Hidden File Enumeration
+Upload Size Restriction Bypass
+File Compression Bomb
+Unsafe Archive Preview
+Cloud File Bucket Enumeration
+Public Backup Archive Exposure
+Insecure Media Processing
+Thumbnail Processing Exploit
+Audio Metadata Injection
+Video Parsing Vulnerability
+PDF JavaScript Injection
+Embedded Script Upload
+File Storage Path Disclosure
+Arbitrary File Move
+Insecure Cloud Object Permissions
+CDN File Cache Leakage
+Exposed Temporary Download URLs
+Public Signed URL Exposure
+Cloud Object Overwrite
+Backup Restoration Abuse
+File Sync Race Condition
+Filename Unicode Confusion
+Case-Sensitive Path Bypass
+File Permission Escalation
+Unsafe File Preview Rendering
+Server File Enumeration
+Extension Filter Bypass
+Hidden Extension Upload
+Double URL Encoding Traversal
+File Include Race Condition
+Shared Hosting File Exposure
+Webroot File Disclosure
+Executable Archive Upload
+Advanced Injection Vulnerabilities (481–520)
+Blind Command Injection
+Delayed Execution Injection
+Environment Variable Injection
+Server Variable Injection
+Regex Injection
+XPath Blind Injection
+LDAP Blind Injection
+CRLF Log Injection
+HTTP Response Splitting
+Cache Key Injection
+XML Signature Wrapping
+XML Entity Expansion
+Dynamic Function Injection
+Runtime Code Evaluation Abuse
+Eval Injection
+Include Path Injection
+Require Statement Injection
+Dynamic Import Injection
+Reflection Injection
+Shell Metacharacter Injection
+API Query Injection
+Webhook Command Injection
+Search Query Injection
+AI Prompt Injection via Web Input
+Markdown Injection
+Rich Text Editor Injection
+BBCode Injection
+Client Template Injection
+Expression Language Abuse
+Search Filter Injection
+Database Function Injection
+Unsafe Query Builder Usage
+JavaScript URI Injection
+CSS Selector Injection
+URL Scheme Injection
+HTML Attribute Injection
+Serialized Object Injection
+Type Juggling Vulnerability
+Integer Truncation Attack
+Encoding Confusion Injection
+Server & Infrastructure Weaknesses (521–560)
+Reverse Proxy Cache Poisoning
+Origin IP Disclosure
+Internal IP Exposure
+Hostname Disclosure
+DNS Zone Transfer Misconfiguration
+Subdomain Takeover
+Dangling DNS Records
+Wildcard DNS Abuse
+Internal Service Exposure
+Exposed Metrics Dashboard
+Prometheus Exposure
+Grafana Exposure
+Kubernetes Dashboard Exposure
+Exposed Docker API
+Public Admin Interface
+Weak Firewall Rules
+Security Group Misconfiguration
+Open Internal APIs
+Public Queue Exposure
+Message Broker Exposure
+RabbitMQ Exposure
+Kafka Exposure
+Redis Command Abuse
+Elasticsearch Index Dump
+Database Management Panel Exposure
+phpMyAdmin Exposure
+Adminer Exposure
+Open Monitoring Interfaces
+Debug Port Exposure
+SSRF via Cloud Metadata
+Internal Port Scanning via SSRF
+DNS Rebinding Attack
+HTTP Request Smuggling
+HTTP Desync Attack
+Reverse Proxy Request Confusion
+TLS Certificate Misbinding
+Insecure HTTP/2 Configuration
+WebSocket Server Misconfiguration
+Server Resource Exhaustion
+Worker Queue Exhaustion
+Data Exposure Vulnerabilities (561–600)
+Personally Identifiable Information Exposure
+Sensitive Log Leakage
+API Response Overexposure
+Password Exposure in Responses
+Token Exposure in URLs
+Secret Leakage in JavaScript
+Environment Variable Disclosure
+Debug Stack Trace Exposure
+Stack Trace Information Leakage
+Email Address Disclosure
+Phone Number Enumeration
+User Profile Data Leakage
+Public Object Storage Exposure
+Cloud Metadata Disclosure
+Error Message Information Disclosure
+Hidden Endpoint Disclosure
+Internal Path Disclosure
+Database Schema Disclosure
+Git Commit History Exposure
+Exposed Configuration Files
+Source Code Comment Leakage
+Hidden API Endpoint Leakage
+Backup Database Exposure
+Secret Keys in Mobile Bundles
+Sensitive Browser Storage Exposure
+Browser Cache Sensitive Data Leakage
+Referrer Header Data Leakage
+PDF Metadata Leakage
+Image Metadata Leakage
+Access Log Disclosure
+Analytics Misconfiguration Leakage
+Public Search Indexing of Private Pages
+Robots.txt Sensitive Disclosure
+Exposed Swagger Documentation
+Exposed GraphQL Playground
+Public Internal Documentation
+Session Data Exposure
+Cross-Tenant Data Leakage
+Misconfigured Data Retention
+Insecure Data Deletion
